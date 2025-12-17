@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dogs Lover</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; color: #333; }
+        header {
+            background: #363535;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        .hero {
+            background: url('https://purina.com.py/sites/default/files/2022-10/purina-brand-edad-de-los-perros-nota_01.jpg');
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 { font-size: 48px; text-shadow: 2px 2px 8px black; }
+        .hero p { max-width: 600px; margin: 20px 0; }
+        .content {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            padding: 60px 20px;
+            flex-wrap: wrap;
+        }
+        .column {
+            max-width: 400px;
+        }
+        .contact {
+            background: #f9f9f9;
+            padding: 40px;
+            border-radius: 8px;
+        }
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact button {
+            padding: 12px 30px;
+            background: #ff9b22;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        footer {
+            background: #ff9b21;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a href="#">About us</a>
+            <a href="#">Gallery</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Dogs lover</h1>
+        <p>Dogs, known as humanity's best friends, offer loyalty, joy, and companionship, enriching our lives with unconditional love and fun.</p>
+        <p>ONLY DOGS<br><small>2000 - 2024</small></p>
+    </div>
+
+    <div class="content">
+        <div class="column">
+            <h3>Dogs</h3>
+            <p>Dogs, known as humanity's best friends, offer loyalty, joy, and companionship, enriching our lives with unconditional love and fun.</p>
+            <p>Dogs, known as humanity's best friends, offer loyalty, joy, and companionship, enriching our lives with unconditional love and fun.</p>
+            <a href="#">More dogs</a>
+        </div>
+
+        <div class="column">
+            <h3>Dogs</h3>
+            <p>Dogs, known as humanity's best friends, offer loyalty, joy, and companionship, enriching our lives with unconditional love and fun.</p>
+            <p>Dogs, known as humanity's best friends, offer loyalty, joy, and companionship, enriching our lives with unconditional love and fun.</p>
+            <a href="#">More dogs</a>
+        </div>
+
+        <div class="contact">
+            <h3>Contact with us</h3>
+            <input type="text" placeholder="Name">
+            <input type="text" placeholder="Email">
+            <textarea placeholder="Message..."></textarea>
+            <button>Send</button>
+        </div>
+    </div>
+
+    <footer>
+        <small>2000 - 2024</small>
+    </footer>
+</body>
+</html>

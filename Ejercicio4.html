@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+          --primary-blue: #08568a;
+          --dark-blue: #143548;
+          --background-light: #fff5ec;
+          --hover-light: #ecd8c6;
+        }
+        * { margin: 0; padding: 0; font-family: 'Montserrat', sans-serif; }
+        header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 10px;
+          background-color: var(--dark-blue);
+        }
+        header .menu a {
+          text-decoration: none;
+          color: var(--background-light);
+          margin: 0 10px;
+          font-weight: bold;
+        }
+        header .menu a:hover { color: var(--hover-light); }
+        header .logo img { width: 36px; }
+        header .search input {
+          padding: 8px;
+          border-radius: 4px;
+          background: var(--background-light);
+          border: none;
+        }
+        .hero {
+          height: 500px;
+          background: url('https://nupec.com/wp-content/uploads/2021/12/domestic-cat-EABDSUL-1024x779.jpg') no-repeat center center/cover;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          color: white;
+        }
+        .hero h1 { font-size: 50px; text-shadow: 2px 2px 8px black; }
+        footer {
+          background: var(--dark-blue);
+          color: var(--background-light);
+          text-align: center;
+          padding: 20px;
+        }
+        .footer-menu {
+          display: flex;
+          justify-content: center;
+          gap: 60px;
+          padding: 30px 0;
+        }
+        .footer-menu div h3 { padding: 10px 0; }
+        .footer-menu a {
+          color: var(--background-light);
+          text-decoration: none;
+        }
+        .footer-menu a:hover { color: var(--hover-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </div>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/128/2330/2330051.png" alt="cat">
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Buscar...">
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>Cat lover</h1>
+    </div>
+
+    <footer>
+        <p>ONLY CATS</p>
+        <small>2000 - 2023</small>
+        <div class="footer-menu">
+            <div>
+                <h3>Cats</h3>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+            </div>
+            <div>
+                <h3>Cats</h3>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+            </div>
+            <div>
+                <h3>Cats</h3>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+            </div>
+            <div>
+                <h3>Cats</h3>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+                <a href="#">More cats</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amantes de los perezosos</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f9f9f9; }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: white;
+        }
+        header img { height: 40px; }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #403e3e;
+        }
+        .hero {
+            background: url('https://us.123rf.com/450wm/troposphere/troposphere1903/troposphere190302919/120211021-patr%C3%B3n-geom%C3%A9trico-vectorial-sin-costuras-fondo-regular-simple-patr%C3%B3n-transparente-monocromo-de.jpg?ver=6');
+            padding: 100px 20px;
+            text-align: center;
+            color: #3c3a3a;
+        }
+        .hero h1 { font-size: 42px; margin-bottom: 20px; }
+        .search-bar {
+            margin: 30px 0;
+        }
+        .search-bar input {
+            padding: 12px;
+            width: 300px;
+            border-radius: 4px 0 0 4px;
+            border: 1px solid #dbd3d3;
+        }
+        .search-bar button {
+            padding: 12px 20px;
+            background: #8fbc8f;
+            color: white;
+            border: none;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+        }
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 60px 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            width: 320px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #e9fae9;
+            text-align: center;
+            padding: 30px;
+            color: #383737;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Hábitat</a>
+            <a href="#">Curiosidades</a>
+            <a href="#">Sobre nosotros</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Amantes de los perezosos</h1>
+        <p>Los perezosos nos inspiran a disfrutar del tiempo sin prisa, en equilibrio con la naturaleza y con una paz que se contagia.</p>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar curiosidades...">
+            <button>Buscar</button>
+        </div>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Hábitos del perezoso</h3>
+            <p>Los perezosos viven suspendidos en los árboles y su metabolismo lento les permite conservar ener...</p>
+        </div>
+        <div class="card">
+            <h3>Conservación</h3>
+            <p>Su hábitat natural, los bosques tropicales, está amenazado por la deforestación y el cambio climático...</p>
+        </div>
+        <div class="card">
+            <h3>Datos curiosos</h3>
+            <p>Los perezosos pueden dormir hasta veinte horas al día y su pelaje alberga algas verdes que les ayuda...</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>ONLY SLOTHS</p>
+        <small>2025 - 2026</small>
+    </footer>
+</body>
+</html>
